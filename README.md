@@ -34,7 +34,12 @@ SRPG Studio の開発元・販売元とは関係のない、個人制作の非�
   - dual-grid-tileset-lab（MIT License, Copyright (c) 2026 kumi0708）
   - JSZip（MIT License を選択）と、JSZip に同梱の pako・lie・immediate・setimmediate（いずれも MIT License）
 - 配布するときは `LICENSE` と `THIRD_PARTY_LICENSES.txt` を必ず一緒に置いてください（MIT License の条件です）。
-- 地形チップの絵柄は、このツールのために新しく描いたものです。
+
+### 外部の画像素材を含んでいません
+
+- このエディタの中に、外部から持ってきた画像は1枚も入っていません。配布ファイルに画像データは埋め込まれていません。
+- 草地・海・崖・山・森・雪などのチップは、すべてプログラムがその場で描いています。ドット絵を一点ずつ計算して作る方式です。
+- そのため、他人の絵を学習させたり取り込んだりした部分はありません。
 
 ### このエディタ自体のライセンス
 
