@@ -8,6 +8,10 @@ SRPG Studio 用のマップチップと配置表を作る、ブラウザで動�
 
 SRPG Studio の開発元・販売元とは関係のない、個人制作の非公式ツールです。
 
+対応言語：日本語・English・简体中文・繁體中文・한국어（画面右上の「言語」で切り替え。最初はブラウザの言語に合わせます）
+
+Available in English, Simplified Chinese, Traditional Chinese and Korean — switch with “Language” at the top right.
+
 ## 使い方
 
 `index.html` をブラウザで開くだけで動きます。インストールやサーバーは要りません。
@@ -16,7 +20,7 @@ SRPG Studio の開発元・販売元とは関係のない、個人制作の非�
 1. 左の道具で地形を塗る
 2. 「仕上がり」で完成の絵を確認する
 3. 「SRPG Studio 用に書き出す」で zip を保存する
-4. zip 内の `readme_ja.txt` の手順で SRPG Studio に取り込む
+4. zip 内の `readme_ja.txt`（言語ごとに `readme_en.txt` など）の手順で SRPG Studio に取り込む
 
 ## 公開のしかた（GitHub Pages の例）
 
