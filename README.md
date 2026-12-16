@@ -33,7 +33,7 @@ Available in English, Simplified Chinese, Traditional Chinese and Korean — swi
 塗った内容はブラウザ内に自動で保存されます。
 
 1. 左の道具で地形を塗る
-2. 「仕上がり」で完成の絵を確認する
+2. 「仕上がり」で完成の絵を確認する（「▶ アニメ再生」で、海・川・滝などの動きを SRPG Studio と同じ 8 コマで確認できます。速さは「ゆっくり・ふつう・速い」から選べます）
 3. 「SRPG Studio 用に書き出す」で zip を保存する
 4. zip 内の `readme_ja.txt`（言語ごとに `readme_en.txt` など）の手順で SRPG Studio に取り込む
 
