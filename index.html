@@ -297,7 +297,7 @@ put=(x,y,c)=>{x=Math.round(x),y=Math.round(y);if(x<0||y<0||x>=e||y>=e)return;let
 sn=(c,a)=>i0?c.map((v,k)=>v*(1-a)+[226,233,244][k]*a):c;
 for(let y=0;y<e;y++)for(let x=0;x<e;x++)if(ok(x,y,at(x>>1,y>>2,8210)*3)||ok(x,y+11,2)&&ok(x,y+4,2))put(x,y,sn(at(x,y>>2,8201)<.42?WHc.soilD:at(x,y>>2,8201)>.86?WHc.st:WHc.soil,.55));
 for(let r=0;r<6;r++)for(let q of[-2,0,2,4,6,-3,-1,1,3,5]){let Q=(q+6)%6,R=r%3,bx=q*8+[0,5,2][R]+2+Math.round((at(Q,R,8202)-.5)*2.4),by=r*16+8+(Q%2?4:-4)+Math.round((at(Q,R,8203)-.5)*3);if(!ok(bx,by,at(Q,R,8204)*2))continue;
-let u=((bx%e)+e)%e/e,o=(by%e)/e,ph=2*Math.PI*fr/Qt-(gt(u,o,2,8205)-.5)*1.3-at(Q,R,8206)*1.1,w=.5-.5*Math.cos(ph),b=.1+.9*w,hh=14+at(Q,R,8207)*3,pts=[];
+let u=((bx%e)+e)%e/e,o=(by%e)/e,ph=2*Math.PI*fr/Qt-(gt(u,o,2,8205)-.5)*1.5-at(Q,R,8206)*2.4,w=.5-.5*Math.cos(ph),b=.1+(.68+.27*at(Q,R,8211))*w,hh=14+at(Q,R,8207)*3,pts=[];
 for(let s=0;s<=1.001;s+=.05)pts.push([bx+b*3.4*s*s*s,by-hh*s+b*1.2*s*s*s]);
 let[tx,ty]=pts[pts.length-1],x=tx,y=ty,ear=[],A=.04+b*.4;for(let k=0;k<13;k++){ear.push([x,y,A]);x+=Math.sin(A),y-=Math.cos(A),A+=b*(k<3?.56:.035)}
 for(let[p,v]of pts)put(p+1,v,sn(WHc.out,.2));for(let[p,v]of pts)put(p,v,sn(v>by-4?WHc.stD:WHc.st,.25));
